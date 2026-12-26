@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tenerife • Friends’ island guide</title><link rel="icon" href="deco/sun.svg">
+<link rel="stylesheet" href="vendor/maplibre-gl.css"><link rel="stylesheet" href="vendor/leaflet.css"><link rel="stylesheet" href="app.css?v=11">
+<script defer src="vendor/maplibre-gl.js"></script><script defer src="vendor/auto.js"></script><script defer src="data.js?v=10"></script><script defer src="app.js?v=11"></script></head>
+<body><main>
+<aside id="panel">
+<header><img class="sun" src="deco/sun.svg" alt="">
+<div><h1>Tenerife</h1><p>Friends’ island guide</p></div><button id="info" class="icon" aria-label="Guide details" title="Guide details"></button></header>
+<nav id="tabs"></nav>
+<div class="tools"><label id="searchbar"><input id="q" type="search" autocomplete="off" placeholder="Search places, friends, events…" aria-label="Search places, friends, events"></label><button id="filter" class="icon" title="Filter by friend or source" aria-label="Filter by friend or source"></button></div>
+<div id="friendbox" hidden></div>
+<div id="venues" hidden></div><div id="list"></div></aside>
+<section id="scene" aria-label="Tenerife map">
+<div id="plate">
+<div class="sea" aria-hidden="true">
+<i></i><i></i><i></i><i></i>
+<svg viewBox="0 0 360 70"><defs><path id="arc" d="M5 61Q180 2 355 61"/></defs>
+<text text-anchor="middle" fill="#f3d9a1" font-family="Georgia,serif" font-size="26" letter-spacing="3.3"><textPath href="#arc" startOffset="50%">ATLANTIC OCEAN</textPath></text></svg>
+</div>
+<div id="map"></div><div id="overlay"></div>
+<div class="rim" aria-hidden="true"><i></i><i></i></div>
+</div>
+<div id="categories"></div>
+<div id="controls"><button id="mode" hidden>2D</button><button id="home" aria-label="Home in Palm-Mar" title="Home in Palm-Mar"></button><button id="fit" title="Show whole island" aria-label="Show whole island"></button><div><button id="plus" title="Zoom in" aria-label="Zoom in">+</button><button id="minus" title="Zoom out" aria-label="Zoom out">−</button></div></div>
+<button id="drive"></button>
+<div id="credit"><a href="https://openfreemap.org/" target="_blank">OpenFreeMap</a> · <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank">© OpenStreetMap</a></div>
+<div id="detail" hidden></div>
+</section>
+<button id="toggle"></button>
+<dialog id="chats"><button class="close" id="chatclose" aria-label="Close event groups">×</button>
+<h2>Events around Tenerife</h2>
+<h3>More calendars</h3>
+<a href="https://partyislandtenerife.com/es/type/house-techno-nights" target="_blank">Party Island Tenerife</a><p>House and techno nights in the south, with ticket links.</p>
+<a href="https://technobeatscloud.com/agenda/eventos/diciembre-2026/espana/tenerife" target="_blank">TechnoBeatsCloud</a><p>December club dates by venue, DJ and party.</p>
+<a href="https://xceed.me/en/tenerife/events" target="_blank">Xceed</a><p>Club listings and tickets, including Papagayo and El Nido.</p>
+<a href="https://lapreviagroup.com/" target="_blank">La Previa Group</a><p>Local promoter for techno and drum and bass.</p>
+<a href="https://tenerife.music/es/events/month/december-2026" target="_blank">Tenerife Music</a><p>Island-wide concerts and club nights in December.</p>
+<h3>Telegram & WhatsApp</h3><p>Public invitations and channels for finding more nights out. Check the date and island with the organizer.</p>
+<h3>WhatsApp</h3>
+<a href="https://chat.whatsapp.com/LP3K4LsPzet1gJjcsXkWlv?mode=gi_t" target="_blank">LocoMoon Fan Club</a><p>House and indie dance. The Tenerife collective shares venues, dates and presales.</p>
+<a href="https://chat.whatsapp.com/ED3reK89efBHl475zvQEza" target="_blank">Tonight Tenerife</a><p>Living Tenerife’s group for party announcements and ticket offers across genres.</p>
+<h3>Telegram</h3>
+<a href="https://t.me/eventsintenerife" target="_blank">Events, activities & parties Tenerife</a><p>Island-wide meetups and party tips. Read the pinned rules on arrival.</p>
+<a href="https://t.me/+uktyPgRdMcMwNmM0" target="_blank">Atlantis Tribe Canary Island</a><p>Psytrance parties across the Canaries. Check which island is hosting.</p>
+<a href="https://t.me/s/DODTFN" target="_blank">Blacklight · Techno nights</a><p>Past Tenerife techno and Crow’s Nest announcements. The latest public post I found was in August 2026.</p></dialog>
+<dialog id="about"><button id="done" class="icon" aria-label="Close"></button><h2>About this guide</h2><p>Choose a pin or a list entry to see your friends’ tips. Use the bookmark to save a shortlist in this browser.</p>
+<button class="action" data-chats>Event groups & calendars</button><h3>Teide drive</h3><p>The route follows a friend’s recommendation, with roads suggested by OSRM.</p>
+<h3>Hiking routes</h3><p>Choose Hikes, then a trail to see its full loop. Distances and ascent refer to the displayed tracks. Check Tenerife ON for current access before setting out.</p><p>Five routes use <a href="https://datos.canarias.es/catalogos/general/dataset/itinerarios-de-la-isla-de-tenerife" target="_blank">Cabildo de Tenerife itinerary data</a> (CC BY). The <a href="https://www.webtenerife.com/que-hacer/naturaleza/senderismo/senderos/ruigomez-erjos-ruigomez/" target="_blank">Ruigómez loop</a> comes from Turismo de Tenerife. Tracks are simplified for display.</p><h3>Map notes</h3><p>In 3D, drag with the right mouse button to tilt or rotate. Use two fingers on a touchscreen. The whole-island button restores the north-facing view. Terrain heights are exaggerated 1.8× to make the ridges easier to see.</p><p>The Polish recommendations are translated, with the original wording under each tip. Area pins are approximate. The island-wide ideas have no fixed location.</p><p>Music listings were checked on 15 December 2026. Expired events drop off the map. Visit the source pages for new dates.</p>
+<details><summary>Map and image credits</summary><p>Swiftmap with MapLibre GL JS, OpenFreeMap Liberty and OpenStreetMap data. Elevation from <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank">Tilezen terrain tiles</a>. Road geometry by <a href="https://project-osrm.org/" target="_blank">OSRM</a>.</p><div id="sources"></div></details></dialog>
+</main></body></html>
